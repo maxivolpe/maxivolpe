@@ -54,9 +54,9 @@ Sistema web SaaS para la gestión integral de gimnasios y academias deportivas. 
 
 [📁 Repo](https://github.com/maxivolpe/tasaciones-carrizo) · [🌐 Demo en vivo](https://tasaciones-carrizo.netlify.app)
 
-Plataforma web especializada en tasaciones de propiedades inmobiliarias. Permite gestionar valuaciones de casas de forma organizada y profesional.
+Plataforma web de tasación inmobiliaria que calcula el valor de una propiedad por el método de comparables (Modelo Roca), con reportes en PDF, manejo de múltiples propiedades comparables, historial de tasaciones y login. En uso activo por una agente inmobiliaria.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 
 ---
 
