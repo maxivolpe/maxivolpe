@@ -10,6 +10,11 @@
 
 ### Proyectos
 
+#### Gym Platform: monolito + microservicio con mensajería · [Repo](https://github.com/maxivolpe/gym-crm)
+
+Lo hice solo en la práctica de EPAM: una API REST que fui llevando de monolito a plataforma con un microservicio. Seguridad con JWT (revocación, bloqueo atómico por intentos fallidos), aviso al microservicio por ActiveMQ con consumidor idempotente y dead letter queue, métricas y Docker Compose.
+**Java 21 · Spring Boot · Spring Security · JPA · MongoDB · ActiveMQ · Docker** · ~1.400 tests con CI, 98,9 % de cobertura de líneas.
+
 #### Sistema de gestión para una pollería · [Demo](https://polleria-demo-qaj9.onrender.com) · [Repo](https://github.com/maxivolpe/polleria-demo)
 
 Producción, stock por sucursal, punto de venta, caja con arqueo ciego, reportes y auditoría para una planta y dos locales. Equipo de 3, cliente real; los dueños lo probaron en el local y no llegó a producción.
