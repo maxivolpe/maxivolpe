@@ -15,6 +15,11 @@
 Lo hice solo en la práctica de EPAM: una API REST que fui llevando de monolito a plataforma con un microservicio. Seguridad con JWT (revocación, bloqueo atómico por intentos fallidos), aviso al microservicio por ActiveMQ con consumidor idempotente y dead letter queue, métricas y Docker Compose.
 **Java 21 · Spring Boot · Spring Security · JPA · MongoDB · ActiveMQ · Docker** · ~1.400 tests con CI, 98,9 % de cobertura de líneas.
 
+#### Asistente de restaurante con LLM · [Repo](https://github.com/maxivolpe/restaurant-chat-llm)
+
+Ejercicio del curso de IA de EPAM: chatbot que responde sobre platos y alérgenos y arma pedidos. Prompt de sistema con datos en contexto, memoria de conversación y **tool calling**; modelo local con Ollama u OpenAI.
+**Java 21 · Spring Boot · LangChain4j · Ollama**
+
 #### Sistema de gestión para una pollería · [Demo](https://polleria-demo-qaj9.onrender.com) · [Repo](https://github.com/maxivolpe/polleria-demo)
 
 Producción, stock por sucursal, punto de venta, caja con arqueo ciego, reportes y auditoría para una planta y dos locales. Equipo de 3, cliente real; los dueños lo probaron en el local y no llegó a producción.
