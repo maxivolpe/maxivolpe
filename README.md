@@ -39,4 +39,4 @@ Funciona como un Uber de técnicos: la solicitud se ofrece a los técnicos cerca
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/maxi-volpe-5398932b2/) · [maxivolpe127@gmail.com](mailto:maxivolpe127@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/m%C3%A1ximo-volpe-5398932b2/) · [maxivolpe127@gmail.com](mailto:maxivolpe127@gmail.com)
